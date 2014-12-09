@@ -48,4 +48,5 @@ For more detailed documentation on the data returned from the API, visit the [of
 
 * [[World of Warcraft APIs]]
 * [[Diablo III APIs]]
+* [[Starcraft II APIs]]
 * [[OAuth APIs]]
