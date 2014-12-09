@@ -28,6 +28,8 @@ BnetApi::OAuth.sc2_profile('ACCESS_TOKEN')
 
 ## World of Warcraft Profile
 
+To get the user's World of Warcraft profile:
+
 ```ruby
 BnetApi::OAuth.wow_profile('ACCESS_TOKEN')
 ```
