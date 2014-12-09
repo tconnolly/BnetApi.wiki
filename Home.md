@@ -1,4 +1,5 @@
 Welcome to the BnetApi wiki!
 
-* [[World of Warcraft APIs | world-of-warcraft-apis]]
-* [[OAuth APIs | oauth-apis]]
+* [[World of Warcraft APIs]]
+* [[Diablo III APIs]]
+* [[OAuth APIs]]
