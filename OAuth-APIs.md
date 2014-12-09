@@ -2,7 +2,7 @@ This library isn't concerned with the OAuth authentication, just retrieving data
 
 You can use the [OmniAuth Bnet](https://github.com/Blizzard/omniauth-bnet) or any other OAuth library to authenticate against the Battle.net OAuth service, and then just pass the user's OAuth Access Token to the OAuth API methods.
 
-#### Account ID
+## Account ID
 
 To get the user's account ID:
 
@@ -10,7 +10,7 @@ To get the user's account ID:
 BnetApi::OAuth.account_id('ACCESS_TOKEN')
 ```
 
-#### Battletag
+## Battletag
 
 To get the user's battletag:
 
@@ -18,7 +18,7 @@ To get the user's battletag:
 BnetApi::OAuth.battletag('ACCESS_TOKEN')
 ```
 
-#### Starcraft II Profile
+## Starcraft II Profile
 
 To get the user's Starcraft II profile:
 
@@ -26,7 +26,7 @@ To get the user's Starcraft II profile:
 BnetApi::OAuth.sc2_profile('ACCESS_TOKEN')
 ```
 
-#### World of Warcraft Profile
+## World of Warcraft Profile
 
 ```ruby
 BnetApi::OAuth.wow_profile('ACCESS_TOKEN')
