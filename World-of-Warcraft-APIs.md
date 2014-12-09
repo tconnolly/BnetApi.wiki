@@ -18,15 +18,13 @@ BnetApi::WoW.auction_data('REALM')
 
 ### Sample Response
 
-```json
-	{
-		"files": [
-			{
-				"url": "http://eu.battle.net/auction-data/7181c5e54bd6d781d46bdadec17e3637/auctions.json",
-				"lastModified": 1418050857000
-			}
-		]
-	}
+```ruby
+{ 
+  "files" => [{
+    "url" => "http://eu.battle.net/auction-data/7181c5e54bd6d781d46bdadec17e3637/auctions.json",
+    "lastModified" => 1418050857000
+  }]
+}
 ```
 
 ## Battlepet API
