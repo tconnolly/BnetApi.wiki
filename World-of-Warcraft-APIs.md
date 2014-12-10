@@ -146,7 +146,29 @@ Available optional fields:
 To get the basic data for a guild:
 
 ```ruby
-BnetApi::WoW.guild('REALM', 'GUILD_NAME')
+BnetApi::WoW.guild('Thunderhorn', 'Banana Revolution')
+```
+
+Example Response:
+
+```ruby
+{
+  "lastModified"=>1418205956000,
+  "name"=>"Banana Revolution",
+  "realm"=>"Thunderhorn",
+  "battlegroup"=>"Misery",
+  "level"=>25,
+  "side"=>1,
+  "achievementPoints"=>1965,
+  "emblem"=>
+    {
+      "icon"=>78,
+      "iconColor"=>"ff101517",
+      "border"=>3,
+      "borderColor"=>"ff0f1415",
+      "backgroundColor"=>"fffffc14"
+    }
+}
 ```
 
 To get any additional data fields, pass them in as extra symbol values:
