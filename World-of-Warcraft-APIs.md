@@ -85,6 +85,8 @@ BnetApi::WoW.challenge_mode_region
 
 ## Character Profile API
 
+### Basic Data
+
 To get the basic data for a character:
 
 ```ruby
@@ -92,6 +94,8 @@ BnetApi::WoW.character('Thunderhorn', 'Ragwolf')
 ```
 
 [Example response](https://gist.github.com/tconnolly/a362f97252e6944e011f)
+
+### Additional Data
 
 To get any additional data fields, pass them in as extra symbol values:
 
@@ -126,6 +130,8 @@ Available optional fields:
 
 ## Guild API
 
+### Basic Data
+
 To get the basic data for a guild:
 
 ```ruby
@@ -133,6 +139,8 @@ BnetApi::WoW.guild('Thunderhorn', 'Banana Revolution')
 ```
 
 [Example response](https://gist.github.com/tconnolly/a1402cf8432fb9ab0b64)
+
+### Additional Data
 
 To get any additional data fields, pass them in as extra symbol values:
 
