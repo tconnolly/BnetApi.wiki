@@ -88,7 +88,26 @@ BnetApi::WoW.challenge_mode_region
 To get the basic data for a character:
 
 ```ruby
-BnetApi::WoW.character('REALM', 'CHARACTER_NAME')
+BnetApi::WoW.character('Thunderhorn', 'Ragwolf')
+```
+
+Example Response:
+
+```ruby
+{
+  "lastModified"=>1418164654000,
+  "name"=>"Ragwolf",
+  "realm"=>"Thunderhorn",
+  "battlegroup"=>"Misery",
+  "class"=>8,
+  "race"=>5,
+  "gender"=>1,
+  "level"=>100,
+  "achievementPoints"=>9225,
+  "thumbnail"=>"wildhammer/209/92974033-avatar.jpg",
+  "calcClass"=>"e",
+  "totalHonorableKills"=>26931
+}
 ```
 
 To get any additional data fields, pass them in as extra symbol values:
