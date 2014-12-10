@@ -91,7 +91,7 @@ To get the basic data for a character:
 BnetApi::WoW.character('Thunderhorn', 'Ragwolf')
 ```
 
-Example Response:
+Example response:
 
 ```ruby
 {
@@ -149,7 +149,7 @@ To get the basic data for a guild:
 BnetApi::WoW.guild('Thunderhorn', 'Banana Revolution')
 ```
 
-Example Response:
+Example response:
 
 ```ruby
 {
@@ -198,7 +198,7 @@ To get the data for an item:
 BnetApi::WoW.item(18803)
 ```
 
-Example Response:
+Example response:
 
 ```ruby
 {
