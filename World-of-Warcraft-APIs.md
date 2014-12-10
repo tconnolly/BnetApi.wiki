@@ -91,24 +91,7 @@ To get the basic data for a character:
 BnetApi::WoW.character('Thunderhorn', 'Ragwolf')
 ```
 
-Example response:
-
-```ruby
-{
-  "lastModified"=>1418164654000,
-  "name"=>"Ragwolf",
-  "realm"=>"Thunderhorn",
-  "battlegroup"=>"Misery",
-  "class"=>8,
-  "race"=>5,
-  "gender"=>1,
-  "level"=>100,
-  "achievementPoints"=>9225,
-  "thumbnail"=>"wildhammer/209/92974033-avatar.jpg",
-  "calcClass"=>"e",
-  "totalHonorableKills"=>26931
-}
-```
+[Example response](https://gist.github.com/tconnolly/a362f97252e6944e011f)
 
 To get any additional data fields, pass them in as extra symbol values:
 
@@ -149,27 +132,7 @@ To get the basic data for a guild:
 BnetApi::WoW.guild('Thunderhorn', 'Banana Revolution')
 ```
 
-Example response:
-
-```ruby
-{
-  "lastModified"=>1418205956000,
-  "name"=>"Banana Revolution",
-  "realm"=>"Thunderhorn",
-  "battlegroup"=>"Misery",
-  "level"=>25,
-  "side"=>1,
-  "achievementPoints"=>1965,
-  "emblem"=>
-    {
-      "icon"=>78,
-      "iconColor"=>"ff101517",
-      "border"=>3,
-      "borderColor"=>"ff0f1415",
-      "backgroundColor"=>"fffffc14"
-    }
-}
-```
+[Example response](https://gist.github.com/tconnolly/a1402cf8432fb9ab0b64)
 
 To get any additional data fields, pass them in as extra symbol values:
 
@@ -295,17 +258,8 @@ To get the data for a quest:
 BnetApi::WoW.quest(13146)
 ```
 
-Example response:
+[Example response](https://gist.github.com/tconnolly/33fded5d217072c6552d)
 
-```ruby
-{
-  "id"=>13146,
-  "title"=>"Generosity Abounds",
-  "reqLevel"=>77,
-  "suggestedPartyMembers"=>0,
-  "category"=>"Icecrown",
-  "level"=>80
-}
 ```
 ## Realm Status API
 
