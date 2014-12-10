@@ -295,6 +295,18 @@ To get the data for a quest:
 BnetApi::WoW.quest(13146)
 ```
 
+Example response:
+
+```ruby
+{
+  "id"=>13146,
+  "title"=>"Generosity Abounds",
+  "reqLevel"=>77,
+  "suggestedPartyMembers"=>0,
+  "category"=>"Icecrown",
+  "level"=>80
+}
+```
 ## Realm Status API
 
 To get the status of all realms in the region:
