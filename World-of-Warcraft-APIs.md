@@ -27,44 +27,6 @@ BnetApi::WoW.auction_data('REALM')
 }
 ```
 
-## Battlepet API
-
-### Battlepet Abilities
-
-To get a battlepet ability from the API:
-
-```ruby
-BnetApi::WoW.battlepet_ability(640)
-```
-
-### Battlepet Species
-
-To get a battlepet species from the API:
-
-```ruby
-BnetApi::WoW.battlepet_species(258)
-```
-
-### Battlepet Stats
-
-To get the default stats for a battlepet:
-
-```ruby
-  BnetApi::WoW.battlepet_stats(258)
-```
-
-The Battlepet Stats API also has three optional parameters:
-
-* level
-* breedId
-* qualityId
-
-Any or all of these can be passed in as named parameters after the species ID:
-
-```ruby
-BnetApi::WoW.battlepet_stats(258, level: 25, breedId: 5, qualityId: 4)
-```
-
 ## Challenge Mode API
 
 ### Realm
@@ -241,6 +203,44 @@ To get the data for an item set:
 
 ```ruby
 BnetApi::WoW.item_set(1060)
+```
+
+## Pet API
+
+### Pet Abilities
+
+To get a pet ability from the API:
+
+```ruby
+BnetApi::WoW.battlepet_ability(640)
+```
+
+### Pet Species
+
+To get a pet species from the API:
+
+```ruby
+BnetApi::WoW.pet_species(258)
+```
+
+### Pet Stats
+
+To get the default stats for a pet:
+
+```ruby
+  BnetApi::WoW.pet_stats(258)
+```
+
+The Pet Stats API also has three optional parameters:
+
+* level
+* breedId
+* qualityId
+
+Any or all of these can be passed in as named parameters after the species ID:
+
+```ruby
+BnetApi::WoW.pet_stats(258, level: 25, breedId: 5, qualityId: 4)
 ```
 
 ## PvP API
